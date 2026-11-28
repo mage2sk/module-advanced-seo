@@ -6,6 +6,8 @@ Other SEO features (structured data, social meta, hreflang, filter URLs, sitemap
 
 Product page: [Advanced SEO Extension for Magento 2](https://kishansavaliya.com/magento-2-advanced-seo.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 ### Meta templates and tokens
