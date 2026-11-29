@@ -423,7 +423,7 @@ The module has no uninstall script. The `panth_seo_*` tables, the `layered_navig
 ## Support
 
 - Product page: [Advanced SEO Extension for Magento 2](https://kishansavaliya.com/magento-2-advanced-seo.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issues](https://github.com/mage2sk/module-advanced-seo/issues)
 
