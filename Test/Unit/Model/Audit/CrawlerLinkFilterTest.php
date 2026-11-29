@@ -30,9 +30,7 @@ class CrawlerLinkFilterTest extends TestCase
 
         $reflection = new \ReflectionClass($crawler);
         $extract = $reflection->getMethod('extractLinks');
-        $extract->setAccessible(true);
         $patterns = $reflection->getMethod('getExcludePatterns');
-        $patterns->setAccessible(true);
 
         return [$crawler, $extract, $patterns->invoke($crawler, 1), $followFiltered];
     }

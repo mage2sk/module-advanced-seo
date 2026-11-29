@@ -181,7 +181,7 @@ Panth Advanced SEO itself does not output JSON-LD, OpenGraph/Twitter tags, hrefl
 |---|---|
 | Magento Open Source | 2.4.4 to 2.4.8 |
 | Adobe Commerce | 2.4.4 to 2.4.8 |
-| PHP | 8.1, 8.2, 8.3, 8.4 |
+| PHP | 8.1, 8.2, 8.3, 8.4, 8.5 |
 | Themes | Hyva (via `view/frontend/hyva.xml`) and Luma |
 
 Magento constraints in `composer.json`: `magento/framework ^103.0`, `magento/module-store ^101.1`, `magento/module-catalog ^104.0`, `magento/module-cms ^104.0`, `magento/module-url-rewrite ^102.0`, `magento/module-catalog-url-rewrite ^100.4`, `magento/module-sitemap ^100.4`, `magento/module-backend ^102.0`, `magento/module-ui ^101.2`, `magento/module-config ^101.2`, `magento/module-eav ^102.1`, `magento/module-configurable-product ^100.4`, `magento/module-grouped-product ^100.4`, `magento/module-bundle ^101.0`, `magento/module-catalog-inventory ^100.4`, `magento/module-directory ^100.4`.
@@ -189,7 +189,7 @@ Magento constraints in `composer.json`: `magento/framework ^103.0`, `magento/mod
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.4 to 2.4.8
-- PHP 8.1 to 8.4
+- PHP 8.1 to 8.5
 - `mage2kishan/module-core` (installed by Composer)
 - Magento cron running (scoring, feeds, duplicate scan, cleanup and the crawl audit run from cron)
 - For asynchronous scoring: the `panth_seo.score_entity.consumer` queue consumer (database connection)

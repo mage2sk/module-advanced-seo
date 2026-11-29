@@ -29,7 +29,7 @@ class PruneOrphansTest extends TestCase
         return $logger;
     }
 
-    private function cron(array|\Throwable $outcome, bool &$swept = null): PruneOrphans
+    private function cron(array|\Throwable $outcome, ?bool &$swept = null): PruneOrphans
     {
         $this->logged = [];
 
